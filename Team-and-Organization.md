@@ -19,7 +19,7 @@ The Chief Architect is responsible for determining how the project should be bui
 
 **Quality Assurance**
 
-Explanation
+Quality Assurance is responsible for ensuring the project works well, and as intended. They are expected to manage the project's testing and keep each team member responsible for the quality and functionality of their code in both normal and extreme circumstances. Overall this person is expected to be aware of the code and practices used by the team, and help maintain reliability and consistency throughout.
 
 **Back End**
 
