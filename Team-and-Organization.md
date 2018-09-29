@@ -23,8 +23,8 @@ Quality Assurance is responsible for ensuring the project works well, and as int
 
 **Back End**
 
-Explanation
+Back End is intended to manage the project's underlying logic and functionality. Their main role is to use tools and practices approved by the Chief Architect to reach the goals of the project. This person will be expected to coordinate with the Front End to make their work accessible by the user.
 
 **Front End**
 
-Explanation
+Front End is responsible for managing how users will interact with the final product. This person will be responsible for making the product's features and functionality accessible to the user by coordinating with the project's Back End. This includes 
