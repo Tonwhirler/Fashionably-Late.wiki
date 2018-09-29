@@ -9,13 +9,22 @@
 ![Organization Chart](https://lh3.googleusercontent.com/zBsaOV7M2OxnLFK3-M2LBBo7FXNweH00T3c_DsmC3eH3ryo74G_I4jDDUjhHaduae9ydLwwv4ud8v-avhdSNaEcx0sWFAZ8eFJn5A9m4E2gEKtv4w5s9htzGeQ-zytoascuNiAC0nrHmxAN7eM8KSN5gJ8I3vcvP8fQaoEw1h3sv_YowEQi9xtyFNytTPjsrT6EvTd3Ko4Oqb4_Hv5M307S7drIbUuWRRw4aaUskKfT0kLRT_18EVMnxgmOjIZWeE084EGRSdE59BDaa4O2c1RysdRyWeWTdvqnv36zp7-t145TRdldCYbOQ7eq6bHKSuVJDPG9t5QPla1SCRwz_UnDXu6378VU8Qs-sh7IZ34K_5KMI-l1BBXjijhwCP7x2wxPz_Pc8y_8Mbwed4E2exR_5bMmUvg7lSFZaqlG6aNx7Db7c1K6wTYwQzJd7b-wi9Ga2gQEEnckD_pX5vBJKjHRmmw8-mGbfg7lNbR-bNh9XLaQglQcSNFFQiUVu09etwRm-djUM_xQlIVx4GAHJSeBwLrFh6J58DzuItrJ57by2GIg7BjPNDvfZYtJgaIDylXWbUOg3jARsk3AvTVjnG71JCYsHr1JamYBvRUVjAV5KHYdldKVQCxeLF6rDKTLXO3suqyRGdb6-F56qa407Rq26C-56hyE9lZYVKFtxrevxOm745O49CeqO=w602-h628-no)
 
 ### Roles and Responsibilities
-## Project Manager
+**Project Manager**
+
+To maintain a consist vision, the Project manager has the strongest say in what the final product should be. They should be aware of the project's development throughout production, and be responsible for timelines, deadlines, and goals. This person is responsible for managing the team's efforts, and keeping the project's objectives within reason.
+
+**Chief Architect**
+
+The Chief Architect is responsible for determining how the project should be built. Having a strong understanding of what needs to be accomplished, they are in charge of deciding what tools should be used and how problems should be addressed. This person plays a significant role in deciding what goals and ideas are feasible, and what is required to achieve them.
+
+**Quality Assurance**
+
 Explanation
-## Chief Architect
+
+**Back End**
+
 Explanation
-## Quality Assurance
-Explanation
-## Back End
-Explanation
-## Front End
+
+**Front End**
+
 Explanation
