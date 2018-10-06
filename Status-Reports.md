@@ -1,1 +1,3 @@
 [Status Report 9/29/18](https://docs.google.com/spreadsheets/d/158Btf1nnlFjMuVjhbh3X0shhvXzq52bDZgnLIoKT1w0/edit?usp=sharing)
+
+[Status Report 10/6/18](https://docs.google.com/spreadsheets/d/1mpe_XtL-Ym1cHpClBJyYflyY2lc5dKd-A0_EINP9Eg4/edit#gid=1396414967)
