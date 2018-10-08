@@ -15,11 +15,11 @@ Development target: Windows application
   * Swap - Changes two player's position 
 
 ## Stretch goals
-Since we have a second / third order ignorance of how the gameplay will feel, we have created a list of ideas that we may implement after the basic requirements have been completed based on playtesting. These are in no particular order: 
+Since we have a second / third order ignorance of how the gameplay will feel, we have created a list of ideas that we may implement after the basic requirements have been completed based on playtesting in order to get the right skill-sabotage-luck balance or just add more polish. These are in no particular order: 
 
 * More pickups
 * Skill-based movement: mini games where the distanced moved depends upon the score gotten, with pickups either affecting the score directly or how the games function. 
-* Dueling: A simple tie-breaking mechanic that is a mix of rock-paper-scissors and a prisoner's dilemma. The winner goes first, but you can surrender and allow the other player to go ahead. Ties cause both players to stall, surrendering makes both players move ahead.
+* Dueling: A simple tie-breaking mechanic that is a mix of rock-paper-scissors and a prisoner's dilemma. The winner goes first, but you can surrender and allow the other player to go ahead. Ties cause both players to stall, both surrendering makes both players move ahead.
 * First place counter: Rather than the first player losing immediately, they have a chance to win if they either got enough points on the way or complete a task after completion, but before the other players arrive. 
 * Events: Item pickups are given by events that occur on tiles rather than at random. Events will either be simple dialogue boxes and options for actions to take with varying consequences (Example: "You see a beggar on the road. Do you (1) ignore him (2) give him money?") or mini games.
 * Finishing requirement: Instead of one end goal, players must have achieved some goal before finishing (i.e. pick up a ticket to the event). This achievement would _force_ players to finish.
@@ -30,4 +30,4 @@ Since we have a second / third order ignorance of how the gameplay will feel, we
 For the November demo, we will have a basic version of the game with only the minimum product and maybe some of the stretch goals.
 
 # Dec 10 demo
-For the December demo, we will have polished our November demo's gameplay and / or added one or more of the stretch goals.
+For the December demo, we will have polished our November demo's gameplay and added one or more of the stretch goals. If the game "feels right" in the November demo we will focus on cosmetic updates and new pickups. If not, we will focus on gameplay balance updates.
