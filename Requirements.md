@@ -30,4 +30,4 @@ Since we have a second / third order ignorance of how the gameplay will feel, we
 For the November demo, we will have a basic version of the game with only the minimum product and maybe some of the stretch goals.
 
 # Dec 10 demo
-For the December demo, we will have polished our November demo's gameplay and added one or more of the stretch goals.
+For the December demo, we will have polished our November demo's gameplay and / or added one or more of the stretch goals.
