@@ -1,3 +1,5 @@
+[Status Report 10/20/18](https://docs.google.com/spreadsheets/d/1IQlYNhwwfUPt-WF5UAr-wHwh_S5KlL92958Qhevig1c/edit?usp=sharing)
+
 [Status Report 10/12/18](https://docs.google.com/spreadsheets/d/1XI1G78lEIavq1uRvYkoLGGyzCQUjA-4N-X6oCPEMLdo/edit?usp=sharing)
 
 [Status Report 10/6/18](https://docs.google.com/spreadsheets/d/1mpe_XtL-Ym1cHpClBJyYflyY2lc5dKd-A0_EINP9Eg4/edit#gid=1396414967)
