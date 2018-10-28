@@ -3,7 +3,7 @@ Fashionably Late is a 4-player party game wherein everyone's goal is to arrive i
 
 We want to achieve a balance of skill, luck, and sabotage. Players should feel that skill is useful, but not a guaranteed victory. New players should have opportunities to win. Players should also be able to focus on sabotaging others, but not to the degree where real life fights might break out.
 
-# Testing Objective
+# Testing Objective and Specifications
 The objective of our test plan is to create a strategy for creating a quality product that matches our requirements and design documents. Our testing will cover the three main sections of our MVP:
 * Network Connectivity
 * Game Flow
@@ -27,6 +27,7 @@ Tests include:
   * Player selection
   * Game connection (see section above)
   * Game start behavior
+    * Game only starts when correct number of players have joined
 * Game Play
   * Correct turn order
   * Correct management of pick-ups (see next section)
@@ -46,6 +47,10 @@ The following tests need to be performed for each ability:
 * After the ability is used, normal behavior resumes
 
 # Testing Strategy & Methods
+Testing on the system will be performed through manual testing, unit testing as well as other automated testing. Integrating a unit testing tool (NUnit) will be a key indicator of code quality. QA will manage automated testing efforts while all on the team will help with manual testing.
+
+Other essential testing methods for code quality will include: User acceptance testing to verify game play vs game specifications; regression testing to ensure nothing breaks as new features are implemented; and integration tests to verify that different parts of the system jive together well.
+
 ## Bug Reporting
 Any defects that are found during the testing process are to be reported through the GitHub reporting tool in the following format:
 * Title of defect
@@ -59,5 +64,3 @@ Any defects that are found during the testing process are to be reported through
 * Assignee - developer assigned to fix the defect
 
 _Defects that are reported will be reviewed by the QA manager and assigned to the appropriate developer by the product manager_.
-
-# Test Specification
