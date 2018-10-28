@@ -16,8 +16,8 @@ The objective of our test plan is to create a strategy for creating a quality pr
 # Testing Strategy & Methods
 ## Bug Reporting
 Any bugs that are found during the testing process are to be reported through the GitHub reporting tool in the following format:
-
-### Title of defect
-### Description of problem
-### Level of 
+* Title of defect
+* Description of problem
+* Level of severity
+* * f
 # Test Specification
