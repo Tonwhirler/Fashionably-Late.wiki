@@ -19,5 +19,13 @@ Any bugs that are found during the testing process are to be reported through th
 * Title of defect
 * Description of problem
 * Level of severity
-  * f
+  * Critical - System failure because of loss or corruption of data. No alternatives but to fix the bug.
+  * High - Feature failure. Alternatives are difficult.
+  * Medium - Feature failure. Alternatives are reasonable.
+  * Low - Spelling errors, displays, documentations. Alternatives are easy.
+* Steps to reproduce error (if applicable)
+* Assignee - developer assigned to fix the defect
+
+Defects that are reported will be reviewed by the QA manager and assigned to the appropriate developer by the product manager.
+
 # Test Specification
