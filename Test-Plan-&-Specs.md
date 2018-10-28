@@ -19,5 +19,5 @@ Any bugs that are found during the testing process are to be reported through th
 * Title of defect
 * Description of problem
 * Level of severity
- * f
+  * f
 # Test Specification
