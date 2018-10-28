@@ -6,6 +6,18 @@ We want to achieve a balance of skill, luck, and sabotage. Players should feel t
 # Testing Objective
 The objective of our test plan is to create a strategy for creating a quality product that matches our requirements and design documents. Our testing will cover the three main sections of our MVP:
 * Network Connectivity
-* Normal Game play
-* Pickups (power-ups that players pick up as the game progresses)
+* Game Flow
+* Pickups (abilities that players pick up as the game progresses)
 
+## Network Connectivity
+## Game Flow
+## Pickups
+
+# Testing Strategy & Methods
+## Bug Reporting
+Any bugs that are found during the testing process are to be reported through the GitHub reporting tool in the following format:
+
+### Title of defect
+### Description of problem
+### Level of 
+# Test Specification
