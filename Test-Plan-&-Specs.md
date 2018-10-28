@@ -13,21 +13,37 @@ _The following illustrates a high-level view of tests that need to be performed.
 
 ## Network Connectivity
 Tests around network connectivity will test the ability for games to be hosted by a player and connected to by the other players joining the game. 
+Tests include:
+* Initial connection
+* Intended behavior upon timing out during a connection
+* intended behavior upon a failed connection
+* Correct behavior upon disconnecting/reconnecting
+
 
 ## Game Flow
 These tests will test the normal game flow to ensure correct logic and flow according to the design specifications. 
 Tests include:
-* Correct turn order
-* Correct winner of the game (the player coming in 2nd place)
-* Correct management of pick-ups
-  * Correctly show when a player has received an ability
-  * Correctly show that a player no longer has the ability after using it
-  * When used, the ability does what is intended
-*  
+* Correct Menu/Lobby behavior
+  * Player selection
+  * Game connection (see section above)
+  * Game start behavior
+* Game Play
+  * Correct turn order
+  * Correct management of pick-ups (see next section)
+  * Players move the correct amount of spaces (based on dice roll)
+  * Players move in the correct direction
+  * Players are unable to perform any actions when it is not their turn
+* Game completion
+  * Correct winner of the game (the player coming in 2nd place)
+  * Game ends and displays results
 
 ## Pickups
-
-## Methods
+There are 4 types of abilities that will need to be tested for correctness. These abilities are: Boost(puts a player ahead by a number of spaces); Stall (freezes a player in place for a time); Reverse (makes a player's move backwards for a time); Swap (changes two player's position)
+The following tests need to be performed for each ability:
+* Correctly show when a player has received an ability
+* Correctly show that a player no longer has the ability after using it
+* When used, the ability does what is intended
+* After the ability is used, normal behavior resumes
 
 # Testing Strategy & Methods
 ## Bug Reporting
@@ -42,6 +58,6 @@ Any defects that are found during the testing process are to be reported through
 * Steps to reproduce error (if applicable)
 * Assignee - developer assigned to fix the defect
 
-Defects that are reported will be reviewed by the QA manager and assigned to the appropriate developer by the product manager.
+_Defects that are reported will be reviewed by the QA manager and assigned to the appropriate developer by the product manager_.
 
 # Test Specification
