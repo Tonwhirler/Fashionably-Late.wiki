@@ -9,13 +9,29 @@ The objective of our test plan is to create a strategy for creating a quality pr
 * Game Flow
 * Pickups (abilities that players pick up as the game progresses)
 
+_The following illustrates a high-level view of tests that need to be performed. This is not an exhaustive list of all testing scenarios and will be updated during game development_.
+
 ## Network Connectivity
+Tests around network connectivity will test the ability for games to be hosted by a player and connected to by the other players joining the game. 
+
 ## Game Flow
+These tests will test the normal game flow to ensure correct logic and flow according to the design specifications. 
+Tests include:
+* Correct turn order
+* Correct winner of the game (the player coming in 2nd place)
+* Correct management of pick-ups
+  * Correctly show when a player has received an ability
+  * Correctly show that a player no longer has the ability after using it
+  * When used, the ability does what is intended
+*  
+
 ## Pickups
+
+## Methods
 
 # Testing Strategy & Methods
 ## Bug Reporting
-Any bugs that are found during the testing process are to be reported through the GitHub reporting tool in the following format:
+Any defects that are found during the testing process are to be reported through the GitHub reporting tool in the following format:
 * Title of defect
 * Description of problem
 * Level of severity
